@@ -1,10 +1,8 @@
-# Playbook
-
-## Add a new AO
+# Add a new AO
 
 TBD
 
-## Update for a new Site Q of an AO
+# Update for a new Site Q of an AO
 
 1. Invite them to the [#site-qs](https://f3soil.slack.com/archives/C04KUE9BEA0) channel.
 1. Update the website:
