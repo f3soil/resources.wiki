@@ -12,6 +12,21 @@
 1. Update the Weaselbot Site Q config:
     1. Requires our MySQL account.
     2. Update [resources:queries/site-qs.sql](https://github.com/f3soil/resources/blob/main/queries/site-qs.sql), in both CTEs, and run the latter one to update.
+1. Add the AO to [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
+    1. Manage Region Calendar > Add an AO
+    1. Manage Region Calendar > Add a recurring event
+1. If the AO has officially launched add it to the map on our website:
+    1. Update the map on [ZeeMaps]( https://www.zeemaps.com/map?group=4619598) (requires password).
+    1. Take a screenshot and update [website:static/img/ao_map.png](https://github.com/f3soil/website/blob/main/static/img/ao_map.png).
+    1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a new workout for the F3 Nation Map](https://old.f3nation.com/submit-new-workout/).
+
+# Update the location or schedule of an AO
+
+1. Update the AO in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
+    1. Manage Region Calendar > Edit an AO
+    1. Manage Region Calendar > Edit a recurring event
+    1. Manage Region Calendar > Delete a recurring event
+1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a workout change request for the F3 Nation Map](https://old.f3nation.com/map-changes/).
 
 # Update for a new Site Q of an AO
 
