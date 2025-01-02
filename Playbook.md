@@ -20,6 +20,19 @@
     1. Take a screenshot and update [website:static/img/ao_map.png](https://github.com/f3soil/website/blob/main/static/img/ao_map.png).
     1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a new workout for the F3 Nation Map](https://old.f3nation.com/submit-new-workout/).
 
+# Update the Backblast or PreBlast templates
+
+1. From any Slack channel send the message `/config-slackblast`.
+1. In the modal window that pops up select "General Settings".
+    - If the modal window never pops up try previous step again.
+    - If the modal window pops up but never populates close it and try previous step again.
+1. Scroll down to the "Backblast Moleskine Template / Starter" or "Preblast Moleskine Template / Starter" and tap on the body text to edit.
+1. Make any changes and then select "Done", then select "Submit", then select "Close".
+1. Edits can take some time to appear saved due to some sort of queueing and/or caching. My preferred way to verify edits is to:
+    1. Wait 60 seconds.
+    1. Switch to another channel.
+    1. Send the message `/backblast` to verify content and then back out of it.
+
 # Update the location or schedule of an AO
 
 1. Update the AO in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
