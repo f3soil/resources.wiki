@@ -17,10 +17,6 @@
 1. Add the AO to [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
     1. Manage Region Calendar > Add an AO
     1. Manage Region Calendar > Add a recurring event
-1. If the AO has officially launched add it to the map on our website:
-    1. Update the map on [ZeeMaps]( https://www.zeemaps.com/map?group=4619598) (requires password).
-    1. Take a screenshot and update [website:static/img/ao_map.png](https://github.com/f3soil/website/blob/main/static/img/ao_map.png).
-    1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a new workout for the F3 Nation Map](https://old.f3nation.com/submit-new-workout/).
 
 ## Update the location or schedule of an AO
 
@@ -58,8 +54,12 @@
         1. Update `url` so it matches the folder name from the previous step.
         1. Update `title` so it matches the AO name from the previous step.
         1. Cut the block (`[[params.menu.main]]`, `url`, `title`, and `sector`) and sort it among its other Sector AOs based on its new name (ignoring articles).
+    1. Update the AO Map (`static/img/ao_map.png`):
+        1. Update the map on [ZeeMaps]( https://www.zeemaps.com/map?group=4619598) (requires password).
+        1. Take a screenshot, framed in similar proportions, and replace the [website:static/img/ao_map.png](https://github.com/f3soil/website/blob/main/static/img/ao_map.png).
     1. You can test changes by running `hugo serve` and viewing the local build of the site it links, e.g., http://localhost:1313/.
     1. Once all changes are complete then commit and push (standard Git workflow).
+1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a new workout for the F3 Nation Map](https://old.f3nation.com/submit-new-workout/) (does this require the Nantan?).
 
 # SiteQ AO Administration
 
