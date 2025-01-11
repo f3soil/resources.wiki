@@ -41,19 +41,43 @@
     1. Requires our MySQL account.
     2. Update [resources:queries/site-qs.sql](https://github.com/f3soil/resources/blob/main/queries/site-qs.sql), in both CTEs, and run the latter one to update.
 
-## Rename an AO
+## Rename a Black Ops location as an AO
 
-1. TBD
+1. [Rename the AO channel](https://slack.com/help/articles/201654073-Rename-a-channel) in Slack.
+1. Rename the AO in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
+    1. Manage Region Calendar > Edit an AO.
+    1. Change the "AO Title".
+1. Update the name on the website:
+    1. Rename the AO folder in `content/locations`.
+    1. Update the AO `index.md` file under its folder in `content/locations`:
+        1. Update both `title` and `name`.
+        1. Update `launched` to the new, official launch date.
+        1. Doublecheck that the `q` is correct.
+    1. Update the site `config.toml`:
+        1. Find the block of `[[params.menu.main]]` that corresponds to the Black Ops location.
+        1. Update `url` so it matches the folder name from the previous step.
+        1. Update `title` so it matches the AO name from the previous step.
+        1. Cut the block (`[[params.menu.main]]`, `url`, `title`, and `sector`) and sort it among its other Sector AOs based on its new name (ignoring articles).
+    1. You can test changes by running `hugo serve` and viewing the local build of the site it links, e.g., http://localhost:1313/.
+    1. Once all changes are complete then commit and push (standard Git workflow).
 
 # SiteQ AO Administration
 
 ## Add a special flag (F3versary, IronPAX, etc.) to a single event
 
-1. TBD
+1. Update the event in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
+    1. Manage Region Calendar > Edit a single event
+    1. Select the AO
+    1. Select the event to edit
+    1. Make your changes
+    1. *ALWAYS* double check every field, including the Q (which you have to tap/click into), is still correct. There is a bug with QSignups that makes it sometimes remember the values of the fields from a previous session which then effectively overwrite the original, correct values.
 
 ## Delete a single event
 
-1. TBD
+1. Update the event in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
+    1. Manage Region Calendar > Delete a single event
+    1. Select the AO
+    1. Select the event to delete
 
 # Slackblasts Administration
 
