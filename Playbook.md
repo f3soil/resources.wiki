@@ -1,4 +1,6 @@
-# Add a new AO
+# AO Administration
+
+## Add a new AO
 
 1. Create the channel in Slack following the appropriate naming convention:
     1. For an AO, `so_<color>_ao_<name>`
@@ -20,7 +22,27 @@
     1. Take a screenshot and update [website:static/img/ao_map.png](https://github.com/f3soil/website/blob/main/static/img/ao_map.png).
     1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a new workout for the F3 Nation Map](https://old.f3nation.com/submit-new-workout/).
 
-# Update the Backblast or PreBlast templates
+## Update the location or schedule of an AO
+
+1. Update the AO in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
+    1. Manage Region Calendar > Edit an AO
+    1. Manage Region Calendar > Edit a recurring event
+    1. Manage Region Calendar > Delete a recurring event
+1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a workout change request for the F3 Nation Map](https://old.f3nation.com/map-changes/).
+
+## Update for a new Site Q of an AO
+
+1. Invite them to the [#site-qs](https://f3soil.slack.com/archives/C04KUE9BEA0) channel.
+1. Update the website:
+    1. Move the previous Site Q to the `qs` section and specify their `term`, e.g., [website:content/locations/outer-rim/index.md](https://github.com/f3soil/website/blob/main/content/locations/outer-rim/index.md?plain=1).
+    1. Update the `q` to the new Site Q.
+1. Update the Weaselbot Site Q config:
+    1. Requires our MySQL account.
+    2. Update [resources:queries/site-qs.sql](https://github.com/f3soil/resources/blob/main/queries/site-qs.sql), in both CTEs, and run the latter one to update.
+
+# Slackblasts Administration
+
+## Update the Backblast or PreBlast templates
 
 1. From any Slack channel send the message `/config-slackblast`.
 1. In the modal window that pops up select "General Settings".
@@ -32,21 +54,3 @@
     1. Wait 60 seconds.
     1. Switch to another channel.
     1. Send the message `/backblast` to verify content and then back out of it.
-
-# Update the location or schedule of an AO
-
-1. Update the AO in [QSignups](https://f3soil.slack.com/archives/D04JRJAFGQN):
-    1. Manage Region Calendar > Edit an AO
-    1. Manage Region Calendar > Edit a recurring event
-    1. Manage Region Calendar > Delete a recurring event
-1. Following the [Best Practices for Managing AOs](https://docs.google.com/document/d/1yRJ4eXtgacgqewplCWsGW7utcEMbSM4O_7zyZaWXZk8/edit#heading=h.1yxc41xjh4w), [submit a workout change request for the F3 Nation Map](https://old.f3nation.com/map-changes/).
-
-# Update for a new Site Q of an AO
-
-1. Invite them to the [#site-qs](https://f3soil.slack.com/archives/C04KUE9BEA0) channel.
-1. Update the website:
-    1. Move the previous Site Q to the `qs` section and specify their `term`, e.g., [website:content/locations/outer-rim/index.md](https://github.com/f3soil/website/blob/main/content/locations/outer-rim/index.md?plain=1).
-    1. Update the `q` to the new Site Q.
-1. Update the Weaselbot Site Q config:
-    1. Requires our MySQL account.
-    2. Update [resources:queries/site-qs.sql](https://github.com/f3soil/resources/blob/main/queries/site-qs.sql), in both CTEs, and run the latter one to update.
